@@ -20,7 +20,8 @@ create table if not exists performers_genres (
 create table if not exists albums ( 
 	album_id SERIAL primary key,
 	release_date date not null,
-	name varchar(100) not null
+	name varchar(100) not null,
+	constraint check_date check (release_date > '1400-01-01')
 );
 	
 create table if not exists albums_performers (
@@ -34,7 +35,7 @@ create table if not exists albums_performers (
 create table if not exists tracks (
 	track_id serial primary key,
 	name varchar(255) not null,
-	duration decimal(10,0) not null,
+	duration integer not null,
 	album_id int not null,
 	constraint fk_album foreign key(album_id) references albums(album_id) on delete cascade
 );
@@ -42,7 +43,8 @@ create table if not exists tracks (
 create table if not exists collections (
 	collection_id serial primary key,
 	name varchar(100) not null,
-	year_release decimal(4,0) not null
+	year_release integer not null,
+	constraint year_relese_check check(year_release > 1400)
 	);
 
 create table if not exists collections_tracks (
