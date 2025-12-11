@@ -17,12 +17,12 @@ where year_release between 2018 and 2020
 -- task 2.4
 select *
 from performers p 
-where length(name) - length(replace(name, ' ',''))+1 = 1tas
+where name not ilike '% %'
 
 -- task 2.5
 select name
 from tracks
-where lower(name) like '%my%' or lower(name) like '%мой%'
+where string_to_array(lower(name), ' ') && array['my', 'мой']
 
 -- task 3.1
 select g."name", count(*)

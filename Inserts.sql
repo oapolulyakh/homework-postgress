@@ -30,7 +30,7 @@ values
 	(6,2),
 	(6,3),
 	(7,1),
-	(8,1)
+	(8,1);
 
 insert into albums (release_date, name)
 values
@@ -46,9 +46,9 @@ values
 	('2025-02-28', 'Alter ego'),
 	('2025-03-07', 'Ruby'),
 	('2025-09-07', 'RRRUN'),
-	('2025-12-05', 'прости меня');
+	('2025-12-05', 'прости меня'),
 	('2019-09-13', 'Hostel'),
-	('2020-07-01', 'Пока не положат в гроб')
+	('2020-07-01', 'Пока не положат в гроб');
 
 insert into albums_performers (album_id, performer_id)
 values
@@ -67,7 +67,7 @@ values
 	(13, 8),
 	(14, 2),
 	(14, 3),
-	(15, 3)
+	(15, 3);
 	
 insert into tracks (name, duration, album_id)
 values
@@ -95,7 +95,8 @@ values
 	('Пила', 177, 14),
 	('Королевство кривых зеркал', 185, 14),
 	('Sorry ma', 177, 14),
-	('Пока не положат в гроб', 227, 15)
+	('Пока не положат в гроб', 227, 15),
+	('Me, myself and I', 215, 11);
 	
 	insert into collections (name, year_release)
 	values
@@ -104,7 +105,7 @@ values
 		('k-pop', 2024),
 		('russian rap', 2023),
 		('favorites', 2019),
-		('your 2020', 2020)
+		('your 2020', 2020);
 	
 	insert into collections_tracks (collection_id, track_id)
 	values
@@ -134,4 +135,4 @@ values
 		(5, 1),
 		(5, 2),
 		(5, 3),
-		(5, 10)
+		(5, 10);
